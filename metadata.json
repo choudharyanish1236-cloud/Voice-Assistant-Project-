@@ -1,0 +1,8 @@
+{
+  "name": "SliceSync Voice Assistant",
+  "description": "A high-end pizza shop voice assistant simulation that uses Gemini Live API to handle order status inquiries, customer authentication, and real-time delivery tracking.",
+  "requestFramePermissions": [
+    "microphone",
+    "geolocation"
+  ]
+}
